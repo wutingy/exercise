@@ -1,0 +1,1235 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>下肢基礎訓練 Lower Limb Foundations｜繁體中文版</title>
+<meta name="description" content="Conor Harris《Lower Limb Foundations》電子書繁體中文翻譯版：足踝與膝蓋健康、步態力學與六週訓練計畫。">
+<style>
+  :root{
+    --purple:#3c4a5e;        /* primary slate */
+    --purple-dark:#2a3340;   /* darker slate */
+    --purple-light:#5a6b80;  /* medium slate */
+    --accent:#4a78b0;        /* blue accent */
+    --ink:#2b2f36;
+    --muted:#6b7280;
+    --bg:#f4f4f6;
+    --card:#ffffff;
+    --line:#e2e5ea;
+    --tip-bg:#eef2f7;
+    --maxw:880px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.85;
+    font-size:17px;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--purple-light);}
+  img{max-width:100%;height:auto;border-radius:10px;display:block;}
+
+  /* ---- Header ---- */
+  header.hero{
+    background:linear-gradient(160deg,var(--purple) 0%,var(--purple-dark) 100%);
+    color:#fff;text-align:center;padding:64px 20px 56px;
+  }
+  header.hero .kicker{letter-spacing:.35em;font-size:13px;opacity:.8;text-transform:uppercase;}
+  header.hero h1{
+    font-size:clamp(34px,7vw,60px);margin:.3em 0 .15em;font-weight:800;line-height:1.1;letter-spacing:.04em;
+  }
+  header.hero .en{font-size:clamp(14px,3vw,20px);opacity:.85;letter-spacing:.2em;font-weight:300;}
+  header.hero .author{margin-top:26px;font-style:italic;opacity:.92;}
+  header.hero .author strong{font-style:normal;font-weight:700;display:block;font-size:20px;}
+  header.hero img{max-width:340px;margin:30px auto 0;border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.35);}
+
+  /* ---- Layout ---- */
+  main{max-width:var(--maxw);margin:0 auto;padding:0 20px 80px;}
+  section{padding-top:54px;}
+  h2{
+    color:var(--purple);font-size:clamp(26px,5vw,36px);font-weight:800;
+    margin:0 0 .2em;line-height:1.2;letter-spacing:.02em;
+  }
+  h2 .en{display:block;font-size:14px;font-weight:400;color:var(--muted);letter-spacing:.18em;margin-top:6px;text-transform:uppercase;}
+  h3{color:var(--purple-dark);font-size:22px;margin:1.6em 0 .4em;font-weight:700;}
+  .section-rule{height:4px;width:64px;background:var(--accent);border-radius:4px;margin:14px 0 22px;}
+  p{margin:0 0 1.1em;}
+  .lead{font-size:18px;}
+  blockquote{
+    margin:1.4em 0;padding:14px 20px;border-left:4px solid var(--accent);
+    background:var(--tip-bg);border-radius:0 10px 10px 0;font-style:italic;color:var(--purple-dark);
+  }
+  ul{margin:0 0 1.1em;padding-left:1.3em;}
+  li{margin:.35em 0;}
+  figure{margin:1.6em 0;}
+  figcaption{font-size:14px;color:var(--muted);text-align:center;margin-top:8px;}
+  .img-row{display:flex;gap:10px;flex-wrap:wrap;}
+  .img-row img{flex:1 1 0;min-width:140px;}
+
+  /* ---- TOC ---- */
+  nav.toc{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:22px 26px;margin-top:36px;box-shadow:0 4px 18px rgba(42,51,64,.07);
+  }
+  nav.toc h2{font-size:20px;margin-bottom:14px;}
+  nav.toc ol{margin:0;padding-left:1.3em;columns:2;column-gap:32px;}
+  @media(max-width:560px){nav.toc ol{columns:1;}}
+  nav.toc a{text-decoration:none;color:var(--ink);}
+  nav.toc a:hover{color:var(--purple-light);text-decoration:underline;}
+
+  /* ---- Exercise cards ---- */
+  .ex{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:24px 26px;margin:22px 0;box-shadow:0 6px 22px rgba(42,51,64,.08);
+  }
+  .ex .tag{
+    display:inline-block;background:var(--tip-bg);color:var(--purple);
+    font-size:12.5px;font-weight:700;letter-spacing:.12em;padding:4px 12px;border-radius:999px;text-transform:uppercase;
+  }
+  .ex h3{margin:.5em 0 .1em;font-size:23px;color:var(--purple);}
+  .ex .en-name{color:var(--muted);font-size:14px;letter-spacing:.04em;margin-bottom:.6em;}
+  .ex-grid{display:grid;grid-template-columns:1fr;gap:6px 28px;margin:14px 0;}
+  @media(min-width:620px){.ex-grid.two{grid-template-columns:1.6fr 1fr;}}
+  .ex-grid .label{font-size:12.5px;font-weight:700;letter-spacing:.1em;color:var(--purple-light);text-transform:uppercase;margin-bottom:2px;}
+  .ex .note{background:#eef3f8;border:1px solid #d3deea;border-radius:10px;padding:10px 14px;font-size:15px;margin:10px 0;}
+  .ex .note b{color:#3a5f8a;}
+  .video-btn{
+    display:inline-flex;align-items:center;gap:8px;background:var(--purple);color:#fff;
+    text-decoration:none;font-weight:700;padding:11px 20px;border-radius:999px;margin:6px 8px 6px 0;
+    transition:background .15s;font-size:15.5px;
+  }
+  .video-btn:hover{background:var(--purple-light);}
+  .video-btn.alt{background:#fff;color:var(--purple);border:2px solid var(--purple);}
+  .video-btn.alt:hover{background:var(--tip-bg);}
+
+  .tip{
+    background:var(--tip-bg);border-radius:12px;padding:16px 20px;margin:14px 0 4px;border:1px solid var(--line);
+  }
+  .tip .tip-h{font-weight:800;color:var(--purple);letter-spacing:.02em;margin-bottom:6px;}
+  .tip ul{margin-bottom:0;}
+
+  /* ---- Recap tables ---- */
+  .recap{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px 24px 18px;margin:18px 0;box-shadow:0 6px 22px rgba(42,51,64,.08);}
+  .recap h3{color:var(--purple);border-bottom:2px solid var(--line);padding-bottom:6px;}
+  table{width:100%;border-collapse:collapse;margin:6px 0 18px;font-size:15.5px;}
+  table th{text-align:left;color:var(--purple-light);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:6px 8px;border-bottom:1px solid var(--line);}
+  table td{padding:7px 8px;border-bottom:1px solid #eef0f3;vertical-align:top;}
+  table td:last-child{text-align:right;white-space:nowrap;color:var(--purple-dark);font-weight:600;}
+  table a{text-decoration:none;}
+  table a:hover{text-decoration:underline;}
+
+  .week-banner{
+    background:linear-gradient(160deg,var(--purple) 0%,var(--purple-dark) 100%);color:#fff;
+    border-radius:16px;padding:28px 26px;margin:46px 0 8px;text-align:center;
+  }
+  .week-banner h2{color:#fff;margin:0;}
+  .week-banner h2 .en{color:rgba(255,255,255,.75);}
+  .week-banner p{margin:.5em 0 0;opacity:.9;}
+
+  .callout{background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:0 12px 12px 0;padding:16px 20px;margin:16px 0;}
+
+  footer{background:var(--purple-dark);color:#c2c9d4;text-align:center;padding:40px 20px;font-size:14px;}
+  footer a{color:#fff;}
+  .disclaimer{font-size:14.5px;color:var(--muted);background:#eef0f3;border-radius:12px;padding:16px 20px;border:1px solid var(--line);}
+  .trans-note{font-size:13.5px;color:var(--muted);font-style:italic;margin-top:8px;}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="kicker">Pinnacle Performance</div>
+  <h1>下肢基礎訓練</h1>
+  <div class="en">LOWER LIMB FOUNDATIONS</div>
+  <div class="author">
+    <strong>Conor Harris</strong>
+    BS, CSCS, XPS, CES, CPT
+  </div>
+  <img src="images/p01_1.jpeg" alt="Lower Limb Foundations 封面">
+</header>
+
+<main>
+
+  <!-- DISCLAIMER -->
+  <section id="disclaimer">
+    <p class="disclaimer">
+      <strong>免責聲明：</strong>本電子書僅供教育用途，並不作為傷害診斷或治療的依據。如果你正處於疼痛之中，請尋求合格的物理治療師協助。
+    </p>
+    <p class="trans-note">本頁為 Conor Harris 原著《Lower Limb Foundations》之繁體中文翻譯版本，圖片與影片連結均來自原書，著作權 © Conor Harris 2023 – 至今。</p>
+  </section>
+
+  <!-- TOC -->
+  <nav class="toc" id="toc">
+    <h2>目錄</h2>
+    <ol>
+      <li><a href="#intro">前言</a></li>
+      <li><a href="#how-to-use">如何使用本電子書</a></li>
+      <li><a href="#foot-mechanics">足部力學概述</a></li>
+      <li><a href="#common-issues">常見足部問題</a></li>
+      <li><a href="#walk-vs-run">走路 vs. 跑步與運動表現</a></li>
+      <li><a href="#breathe">如何呼吸</a></li>
+      <li><a href="#program">訓練計畫總覽</a></li>
+      <li><a href="#shoewear">鞋款的考量</a></li>
+      <li><a href="#resources">輔助器材：楔形板</a></li>
+      <li><a href="#weeks12">第 1–2 週</a></li>
+      <li><a href="#weeks34">第 3–4 週</a></li>
+      <li><a href="#weeks56">第 5–6 週</a></li>
+      <li><a href="#offer">進階課程</a></li>
+      <li><a href="#ending">結語</a></li>
+    </ol>
+  </nav>
+
+  <!-- INTRODUCTION -->
+  <section id="intro">
+    <h2>前言<span class="en">Introduction</span></h2>
+    <div class="section-rule"></div>
+    <figure><img loading="lazy" decoding="async" src="images/p03_1.jpeg" alt="教練指導足部訓練"></figure>
+    <p class="lead">歡迎閱讀這本電子書。它是為了想要改善足、踝、膝健康，並讓這些結構與身體其他部位（也就是髖部與軀幹）協同運作的人所設計的。</p>
+    <p>這套計畫的前提是：身體的所有部位都是相連的，沒有任何動作是孤立發生的。我一再看到，那些在對抗足底筋膜炎、膝內側或外側疼痛、阿基里斯肌腱病變等問題的人，幾乎總是不僅在膝蓋與足部本身有明顯的限制，沿著動力鏈往上到髖部、甚至軀幹也都有限制。</p>
+    <p>雖然每個人都有各自的表現方式與限制，但人體終究是人體。這套計畫的撰寫目的，就是針對絕大多數人在膝蓋與足部所面臨、最常見的動作與生物力學相關問題。</p>
+  </section>
+
+  <!-- HOW TO USE -->
+  <section id="how-to-use">
+    <h2>如何使用本電子書<span class="en">How to Use the eBook</span></h2>
+    <div class="section-rule"></div>
+    <p>請完全照著書中所寫的去執行。如果你只做一半、然後跑來跟我說「沒有用」，我不會太能接受這種說法。</p>
+    <p>只要你勤奮地遵循，這套計畫就會幫到你。每一個動作的選擇都有非常明確的理由，每個動作都在為你的身體提供某種特定的刺激，而那是計畫中其他動作所無法取代的。</p>
+    <p>書中有幾種不同類型的練習：</p>
+
+    <h3>每日練習（Daily Drills）</h3>
+    <p>這些是你每天都要做的。每天應完成約 3–4 組、依規定的次數和（或）呼吸循環數。需要每天持續地給身體輸入刺激，才能說服它接受新的姿勢並隨時間維持。最理想的做法是早上做幾組、晚上做幾組。我對所有學員都說：</p>
+    <blockquote>「你會多快看到成果，球在你自己手上。」</blockquote>
+    <p>做得少，成果就慢；做得多，大概就會看到比較快的成果。</p>
+
+    <h3>肌力訓練（Strength Exercises）</h3>
+    <p>這些每週做三次，依規定的組數與每組次數執行。它們是為了幫助你「掌控（own）」你在每日練習中所獲得的活動範圍。這部分並非越多越好，所以請依計畫所述的指引執行。</p>
+    <p>至於負荷量，我建議肌力動作的自覺用力程度（RPE）不超過 8/10。也就是說，在每組最後一下之後，你還保留有兩下品質良好的反覆次數。</p>
+    <p>若動作有標示節奏（tempo），會以 <b>X:X:X</b> 的格式呈現。數字代表秒數：第一個數字是離心（放低）階段，第二個是離心與向心之間的停頓，第三個是向心（「收縮」）階段。</p>
+
+    <h3>等長訓練（Isometric Exercises）</h3>
+    <p>這類動作在本質上更具挑戰性，著重於改善「共同收縮（co-contraction）」的能力——也就是多條肌肉一起在某關節周圍協同運作，在較高速度的動作（以及在較小程度上的步態）中穩定該關節。它們同時也有助於改善肌腱健康。</p>
+
+    <h3>增強式訓練（Plyometric Exercises）</h3>
+    <p>這類動作在本質上更加吃力。它們對於在動態、高衝擊與高速度的動作中建立組織與肌腱的韌性至關重要。即使你不是運動員，這些動作對於訓練那些無法靠一般肌力訓練或等長訓練獲得的組織特質，仍是不可或缺的。</p>
+    <p>以上每一種類型的練習對本計畫都很重要，不應被略過。若你略過，成果就會大打折扣。</p>
+  </section>
+
+  <!-- FOOT MECHANICS -->
+  <section id="foot-mechanics">
+    <h2>足部力學概述<span class="en">Foot Mechanics Overview</span></h2>
+    <div class="section-rule"></div>
+    <p>足部會與下半身和上半身協同運作，幫助我們在人體移動（步態）中前進。許多人有足底筋膜炎、踝關節夾擠、腳跟疼痛等問題。這些人共通的傾向是：他們的足部無法與下半身（甚至上半身）有效配合，順利地走過整個步態週期。</p>
+    <p>有東西缺失了；而如果我們無法真正取得某個活動範圍與（或）關節動作，身體就會沿著「阻力最小的路徑」進行代償，去找到它所缺乏的部分。</p>
+    <p>在深入細節之前，先來看看步態週期中應該正常發生的事。若想了解更多，可以看我在 YouTube 上免費的下半身生物力學入門講座。</p>
+
+    <h3>腳跟著地與站立早期（Heel Strike &amp; Early Stance）</h3>
+    <p>我們應該先用外側（外緣）腳跟著地，同時髖部處於屈曲。此時身體偏向外旋的姿勢；但一旦與地面接觸後，我們就快速地朝髖部內旋的方向移動。</p>
+    <figure>
+      <img loading="lazy" decoding="async" src="images/p06_1.png" alt="站立期各階段時間百分比示意圖">
+      <figcaption>站立期各階段所佔的時間百分比：腳跟著地 0%、前足接觸 20%、抬跟 55%、前足承重最大 78%、腳尖離地 100%。</figcaption>
+    </figure>
+    <figure>
+      <img loading="lazy" decoding="async" src="images/p07_1.jpg" alt="足部旋後與蹠屈骨骼示意">
+      <figcaption>足部偏向旋後（supination）與蹠屈（plantar flexion）；當大腳趾與地面接觸時，站立早期在技術上即告結束。</figcaption>
+    </figure>
+    <figure>
+      <img loading="lazy" decoding="async" src="images/p07_2.jpg" alt="站立早期步態照片">
+      <figcaption>站立早期的實際步態樣貌。</figcaption>
+    </figure>
+
+    <h3>全足著地（Foot Flat）</h3>
+    <p>在這個階段，我們的足部正在旋前（pronating，足弓塌平），下半身朝向內旋的姿勢移動。此時我們的骨盆也轉離站立腳達到最遠的程度。</p>
+    <figure class="img-row">
+      <img loading="lazy" decoding="async" src="images/p08_1.jpg" alt="全足著地步態照片">
+      <img loading="lazy" decoding="async" src="images/p08_2.jpg" alt="全足著地骨骼示意">
+    </figure>
+    <figure>
+      <img loading="lazy" decoding="async" src="images/p09_1.png" alt="絞盤機制示意圖">
+      <figcaption>足弓的塌平會拉伸足底（腳底）肌肉，這些肌肉主要是足部的旋後肌群。這稱為「絞盤機制（Windlass Mechanism）」，對於在站立後期能把足弓「重新彈起」至關重要。若足部無法正常旋前，這件事就會很難做到。全足著地階段在我們開始轉向站立腳那一側時結束。</figcaption>
+    </figure>
+
+    <h3>站立中期（Mid-Stance）</h3>
+    <p>現在我們正轉向站立腳那一側，足弓開始上升、進入旋後的姿勢。我們的髖部仍處於內旋，但正緩慢地轉換到外旋。下圖顯示這發生在步態週期的約 30% 處。</p>
+    <figure>
+      <img loading="lazy" decoding="async" src="images/p10_1.png" alt="骨盆、股骨、脛骨在步態週期中的旋轉曲線">
+      <figcaption>步態週期中骨盆、股骨、脛骨的內外旋變化（站立期與擺動期）。</figcaption>
+    </figure>
+    <figure class="img-row">
+      <img loading="lazy" decoding="async" src="images/p10_2.png" alt="站立中期骨骼示意一">
+      <img loading="lazy" decoding="async" src="images/p10_3.png" alt="站立中期骨骼示意二">
+    </figure>
+    <p>這是把足部正確動作與髖部連結起來的關鍵環節。如果我們想改善重心由左到右轉移的機制，就必須在髖部內旋的同時，能讓足弓旋後。站立中期在腳跟開始離地時結束。</p>
+
+    <h3>腳尖離地與站立後期（Toe-Off / Late Stance）</h3>
+    <p>現在我們要移動到離開站立腳的時刻。此時足部處於非常旋後（足弓較高）的姿勢。整體上我們的骨盆仍朝向那一側，但上半身現在已轉向另一側。</p>
+    <figure class="img-row">
+      <img loading="lazy" decoding="async" src="images/p11_1.jpg" alt="腳尖離地階段步態照片">
+      <img loading="lazy" decoding="async" src="images/p11_2.jpg" alt="腳尖離地階段的骨骼旋轉示意">
+      <figcaption style="flex-basis:100%">此時我們正朝外旋移動；但如同前面所提到的，要先從內旋的位置開始。當足部離地時，我們正朝內旋移動，但整體上仍維持<strong>相對</strong>外旋的狀態。若足部無法正常旋後，要從那一側蹬地推進就會很困難。</figcaption>
+    </figure>
+  </section>
+
+  <!-- COMMON ISSUES -->
+  <section id="common-issues">
+    <h2>常見足部問題<span class="en">Common Foot Issues</span></h2>
+    <div class="section-rule"></div>
+    <p>如上所述，對多數人來說，身體會發展出一套策略，去彌補我們在活動範圍與正確關節動作上所欠缺的部分。</p>
+    <p>透過阻力最小路徑最常見的策略，就是把自己往前推；這可以表現為幾種不同形式，最主要的是以下這種：</p>
+
+    <h3>骨盆前傾（Anterior Pelvic Tilt）</h3>
+    <p>在這種情況下，骨盆明顯向前傾，把我們的質心更往前推到腳趾上。當這發生時，下半身的方向會出現一些改變：</p>
+    <figure class="img-row">
+      <img loading="lazy" decoding="async" src="images/p12_1.png" alt="骨盆前傾照片與骨骼示意">
+      <img loading="lazy" decoding="async" src="images/p12_2.png" alt="骨盆前傾連鎖反應標示圖">
+      <figcaption style="flex-basis:100%">骨盆向前傾 → 髖內旋 → 腿（脛骨/股骨）內旋 → 膝蓋向內移動 → 足部過度旋前。</figcaption>
+    </figure>
+    <p>在一般情況下，這會讓我們失去取得完整外旋能力的本事，也失去正確用腳跟著地以及伸展髖部的能力。</p>
+
+    <h3>骨骼中的扭轉與扭力（Twists and Torque in Bones）</h3>
+    <p>在典型（但絕非全部）的情況下，雙腿會跟隨髖部與足部的動作。如果骨盆外旋，股骨與脛骨會跟著外旋，足部則旋後；如果骨盆內旋，股骨與脛骨會跟著內旋，足部則旋前。</p>
+    <p>如果我們看到一種姿勢或動態動作中，不同骨骼朝著明顯不同的方向移動，那麼膝蓋與足部就常會出問題——因為這些扭力會彼此對抗，靠代償去填補缺失的動作選項。最常見的情形（下圖是為了視覺化而選的相當極端的例子）是：股骨內旋、脛骨外旋，且足弓比正常更低。</p>
+    <figure>
+      <img loading="lazy" decoding="async" src="images/p13_1.png" alt="股骨內旋、脛骨外旋、踝旋前示意">
+      <figcaption>髖內旋、內收、脛骨外旋、踝旋前——彼此對抗的扭力。</figcaption>
+    </figure>
+    <p>反過來說，也可能出現一種情況：儘管骨盆仍較往前，足弓卻是「高」的。在這種情況下，重量常落在腳趾上，他們「繞過」足弓的旋前，直接踩在腳趾上前進。這些人常有拇趾外翻（bunion），或腳趾方向偏離身體中線。</p>
+    <figure class="img-row">
+      <img loading="lazy" decoding="async" src="images/p14_1.png" alt="高足弓側面示意">
+      <img loading="lazy" decoding="async" src="images/p14_2.png" alt="腳趾方向偏離中線的正面照片">
+      <figcaption style="flex-basis:100%">高足弓並把重量放在腳趾、繞過旋前的足部；腳趾方向常偏離身體中線。</figcaption>
+    </figure>
+    <p>無論你是哪一種問題，我都已將改善足、踝、膝力學的各個面向納入考量。有些動作你會做得好，有些則沒那麼好。這套計畫的重點，是讓你在與運動表現相關的步態與移動的所有階段中都能有效率地運作。</p>
+  </section>
+
+  <!-- WALK VS RUN -->
+  <section id="walk-vs-run">
+    <h2>走路 vs. 跑步與運動表現<span class="en">Walking vs Running &amp; Athletic Movement</span></h2>
+    <div class="section-rule"></div>
+    <p>走路、跑步、衝刺與其他類型的運動動作，在某些特質上相似，但並不是同一回事。</p>
+    <p>無論是哪種任務，我們仍然會<strong>相對地</strong>從外旋的位置移動到內旋。差別在於：當以較高速度移動時，我們會在軟組織中更多地運用等長收縮。</p>
+    <p>在這些運動動作的脈絡下，這些等長收縮被稱為「共同收縮（co-contraction）」，它讓我們在著地時能製造剛性（stiffness），使肌腱能像彈簧一樣被拉伸並回彈。</p>
+    <figure>
+      <img loading="lazy" decoding="async" src="images/p15_1.png" alt="肌腱拉伸與回彈三階段示意">
+      <figcaption>落地前的準備期（肌肉預活化）→ 肌腱伸長、儲存彈性能量 → 縮短、釋放儲存的彈性能量。</figcaption>
+    </figure>
+    <p>為了讓足部能與膝蓋和髖部協同運作，我們需要這些共同收縮搭配特定的肌肉群，去穩定關節，並讓肌腱成為負責伸長的那個組織。</p>
+    <figure>
+      <img loading="lazy" decoding="async" src="images/p16_1.jpg" alt="各種運動中的共同收縮示意">
+      <figcaption>各種運動中的共同收縮：膝踝周圍、肩膀周圍、腳踝周圍、軀幹與髖部周圍。</figcaption>
+    </figure>
+    <p>即使你不是運動員或跑者，這些共同收縮練習對你仍然不可或缺，因為它們在我們的日常生活與步態週期中（以較小的程度）仍會發生。</p>
+  </section>
+
+  <!-- BREATHE -->
+  <section id="breathe">
+    <h2>如何呼吸<span class="en">How to Breathe</span></h2>
+    <div class="section-rule"></div>
+    <p>在某些練習中，呼吸是這套計畫成功的基礎。在把它整合進動作之前，請先了解如何有效地呼吸。</p>
+    <p>如果某個練習帶有呼吸成分，這是我希望你執行的方式：透過嘴巴放鬆、完整地吐氣。<em>吐得越長、越放鬆越好。</em>許多人用六塊肌（前側腹肌）多過於用腹斜肌（側腹肌），然而真正驅動正確呼吸的，正是我們的腹斜肌。</p>
+    <p>因此，當你吐氣時，我希望你能感覺到的是腹斜肌，而不是六塊肌。想像「果凍肚」——好像你的肚子是一個裝滿果凍的甜甜圈。腹斜肌應該是<em>因為你在吐氣</em>而啟動，而不是因為你在「用力繃緊」。如果沒感覺到它們，就把氣吐得夠長（<strong>但不要理解成要用力吐</strong>）。就這樣。一般指引是吐氣 5–10 秒、吸氣 5–10 秒，這樣等於計畫中所說的「一次呼吸」。</p>
+    <p><a class="video-btn" href="https://youtu.be/SYJu_y6WvEc" target="_blank" rel="noopener">▶ 觀看呼吸的詳細說明影片</a></p>
+  </section>
+
+  <!-- PROGRAM -->
+  <section id="program">
+    <h2>訓練計畫<span class="en">The Program</span></h2>
+    <div class="section-rule"></div>
+    <p>現在進入計畫本身。本電子書分為六週，每週的進階都建立在前一週的基礎上。</p>
+    <p>概念是：隨著你獲得新的活動範圍，後面的進階會建立在前幾週之上。我有策略地挑選了一些動作，這些動作對於剛接觸這類練習的人效果最好。</p>
+    <p>持續反覆地練習，能幫你隨時間逐步把特定姿勢與肌肉整合到更難的位置。請不要略過任何一週。<strong>如果你必須某天缺練，請務必把該階段的動作至少完成 14 天，再進入下一階段。</strong></p>
+    <p>我發現 14 天是一個非常有效的時間軸，足以讓身體適應目標姿勢、活動範圍等。</p>
+
+    <h3>把這些動作整合進訓練課表<span class="en" style="display:block;font-size:13px;color:var(--muted);font-weight:400;letter-spacing:.1em;margin-top:4px;">Incorporating the Exercises into a Training Session</span></h3>
+    <p>這套計畫可以單獨進行，也可以搭配一般的肌力訓練或運動表現課表。每日練習是重量訓練很棒的暖身，也很適合用在運動情境中。</p>
+    <p>如果你想把這些動作整合進課表，我的建議如下：</p>
+    <ul>
+      <li>每個每日練習各做 2 組，當作暖身</li>
+      <li>暖身後做 2 組當週的等長練習</li>
+      <li>等長練習後做 2 組增強式練習</li>
+      <li>把肌力訓練當作當天的「輔助訓練（Accessory Block）」完成——也就是當天訓練的最後一個項目</li>
+    </ul>
+    <p>這些組數可以、也應該計入你當天的目標總組數。所以如果你在暖身時做了 2 組每日練習，那天就只需要再做一兩組。接著再去做當天活動更專項的內容。</p>
+    <p>你也可以把肌力動作安排在沒有訓練的休息日，因為它們不會太重、也不至於疲勞到影響你從完整訓練中恢復。</p>
+
+    <h3>計畫策略總覽<span class="en" style="display:block;font-size:13px;color:var(--muted);font-weight:400;letter-spacing:.1em;margin-top:4px;">Program Strategy Overview</span></h3>
+    <p>計畫的目標，是恢復足部在整個步態週期中與髖部、甚至上半身協同運作的能力。如前所述，人體動作有各種形式，但依動作不同，它們都是我們在不同情境下走過「步態各階段」能力的展現。</p>
+    <p>多數人在髖部、腿與足部之間缺乏相對的動作，無法正確取得這些動作。我們會先恢復站立早期的力學，再逐步建立從站立早期過渡到中期、再到後期的能力。</p>
+    <ul>
+      <li><strong>第 1–2 週</strong>聚焦於站立早期的力學。為了能正確旋前並取得內旋，我們必須先從相對外旋與足部旋後的位置出發。這兩週為我們能有效達成腳跟著地力學奠定基礎，好讓我們在接下來幾週能掌控站立中期與後期。</li>
+      <li><strong>第 3–4 週</strong>設計用來逐步整合更具挑戰的維持姿勢，並偏向髖與腿的內旋，搭配足部的旋前與背屈。</li>
+      <li><strong>第 5–6 週</strong>我們開始複製更具動態、體能更吃力、也更有挑戰的活動。此時許多情況下我們會完全站直，並整合更多步態專項的內容，以最大化過渡到站立後期的能力。我們站立後期的力學，好壞取決於站立中期與早期的力學。</li>
+    </ul>
+  </section>
+
+  <!-- SHOEWEAR -->
+  <section id="shoewear">
+    <h2>鞋款的考量（請勿略過）<span class="en">Shoewear Considerations</span></h2>
+    <div class="section-rule"></div>
+    <p>鞋款是一個<em>非常重要</em>的主題，因為對許多人而言，即使把所有正確的練習與動作都做了，但他們每天穿（以及/或者運動時穿）的鞋子卻在傷害他們的足部。<strong>我強烈建議你考慮在接下來 6 週升級成適合這套計畫的鞋款。</strong></p>
+    <p>這套計畫中的動作，是為了強化你的足與踝，並把它與其餘的動力鏈整合而設計。不幸的是，許多人穿的鞋子屬於以下兩種：</p>
+    <p><strong>1. 太厚軟（Too cushiony）</strong>——這基本上會為你的腳製造一個「感覺剝奪室」。在這種情況下，你的足部無法與地面建立理想的關係，你會很難在步態週期中正確整合足部與髖部的力學與時序。</p>
+    <p><strong>2. 太缺乏支撐（Too unsupported）</strong>——這常發生在某些足部其實需要支撐（很多時候是足弓支撐與後跟穩定）的人身上，否則會像上面說的那樣，但以不同方式造成足與地面、髖部關係的問題。例如高足弓的人。如果你穿赤足鞋、又有無法塌平（旋前）的高足弓，那你會很難旋前與內旋，直到足弓底下有支撐，讓足弓有東西可以「往下壓」。</p>
+    <p>無論哪種情況，我的目標都是希望你最終能隨時穿任何你想穿的鞋。然而，有時我們需要先從一雙在一段時間內對我們有效的支撐性鞋款開始。如果你看不到能維持的成果，我最好的建議是看這支影片：</p>
+    <p><a class="video-btn" href="https://youtu.be/GWihpCoeorQ" target="_blank" rel="noopener">▶ 觀看鞋款說明影片（WATCH）</a></p>
+  </section>
+
+  <!-- RESOURCES -->
+  <section id="resources">
+    <h2>優化練習的輔助器材<span class="en">Resources for Optimizing Exercises</span></h2>
+    <div class="section-rule"></div>
+    <p>在某些足部專項的活動度練習中，我們會使用楔形板（wedges）來把足部擺放到能最理想地恢復足部旋前與旋後機制的位置。</p>
+    <p>楔形板對這套計畫並非絕對必要——我不想設計一套需要大量外部工具才能成功的計畫——但它們確實有幫助，很多情況下幫助還不小。</p>
+    <p>你可以使用任何長得像這樣、坡度不會過陡的傳統深蹲楔形板。以下是我推薦的款式（我與這些公司沒有任何利益關係，純粹是喜歡他們的產品）：</p>
+    <figure class="img-row">
+      <img loading="lazy" decoding="async" src="images/p21_1.jpg" alt="深蹲楔形板">
+      <img loading="lazy" decoding="async" src="images/p21_2.jpg" alt="紅色楔形板">
+    </figure>
+    <p><a class="video-btn" href="https://a.co/d/9etuosO" target="_blank" rel="noopener">取得楔形板（推薦款）</a></p>
+    <p>我常用、也喜歡的替代款來自 Amazon。它們的好處是一組有兩塊，所以你可以調整高度、挑選最適合你雙腳的：</p>
+    <figure><img loading="lazy" decoding="async" src="images/p22_1.jpg" alt="替代款楔形板（兩塊一組）"></figure>
+    <p><a class="video-btn" href="https://a.co/d/7BB7PiQ" target="_blank" rel="noopener">取得替代款楔形板</a></p>
+  </section>
+
+  <!-- =================== WEEKS 1-2 =================== -->
+  <div class="week-banner" id="weeks12">
+    <h2>第 1–2 週<span class="en">Weeks 1–2 · Early-Stance Mechanics</span></h2>
+    <p>建立站立早期的力學基礎</p>
+  </div>
+
+  <section>
+    <h3 style="color:var(--purple-light);letter-spacing:.05em;">每日練習 Daily Drills</h3>
+
+    <!-- Daily Drill #1 -->
+    <div class="ex">
+      <span class="tag">每日練習 #1 · 每天 2+ 組</span>
+      <h3>腿部滾筒放鬆序列</h3>
+      <div class="en-name">Leg Rolling Sequence</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <p style="margin:0">改善放鬆/減壓腿部組織與肌肉的能力，這些緊繃會限制構成膝蓋的骨骼的良好旋轉，並影響踝/足的動作。</p>
+        </div>
+        <div>
+          <div class="label">次數</div>
+          <p style="margin:0">每個方向總共滾 15 下（三種滾法都各 15 下）。</p>
+        </div>
+      </div>
+      <figure class="img-row">
+        <img loading="lazy" decoding="async" src="images/p23_1.jpg" alt="內側腿滾筒">
+        <img loading="lazy" decoding="async" src="images/p23_2.jpg" alt="外側腿滾筒">
+        <img loading="lazy" decoding="async" src="images/p23_3.jpg" alt="內側股四頭肌滾筒">
+      </figure>
+      <a class="video-btn" href="https://youtu.be/_4RDS9xDS1E" target="_blank" rel="noopener">▶ #1 內側腿滾筒</a>
+      <a class="video-btn" href="https://youtu.be/SSIqhDVOKeI" target="_blank" rel="noopener">▶ #2 外側腿滾筒</a>
+      <a class="video-btn" href="https://youtu.be/-pvwEvYDXp8" target="_blank" rel="noopener">▶ #3 內側股四頭肌滾筒</a>
+      <div class="tip">
+        <div class="tip-h">如何知道自己做對了：</div>
+        <ul>
+          <li>你完全在髖部後側（也許側邊有一點）感覺到伸展，髖部前側則完全沒有感覺</li>
+          <li>你可以讓整個腳掌貼平，但重量主要落在腳跟</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Daily Drill #2 -->
+    <div class="ex">
+      <span class="tag">每日練習 #2 · 每天 2+ 組</span>
+      <h3>足部滾球放鬆序列</h3>
+      <div class="en-name">Foot Rolling Sequence</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <ul style="margin:0">
+            <li>以特定方式改善足部組織/肌肉的減壓能力，幫助足部更好地與地面連結</li>
+            <li>應能幫你在其他矯正動作上獲得更好的成效</li>
+          </ul>
+        </div>
+        <div>
+          <div class="label">次數</div>
+          <p style="margin:0">每個方向總共滾 15 下（三種滾法都各 15 下）。</p>
+        </div>
+      </div>
+      <figure class="img-row">
+        <img loading="lazy" decoding="async" src="images/p25_1.jpg" alt="內側足滾球">
+        <img loading="lazy" decoding="async" src="images/p25_2.jpg" alt="前足滾球">
+        <img loading="lazy" decoding="async" src="images/p25_3.jpg" alt="外側足滾球">
+      </figure>
+      <a class="video-btn" href="https://youtu.be/tt0RQZSqHY0" target="_blank" rel="noopener">▶ #1 內側足滾球</a>
+      <a class="video-btn" href="https://www.youtube.com/watch?v=LbdTg3QvrfQ" target="_blank" rel="noopener">▶ #2 前足滾球</a>
+      <a class="video-btn" href="https://youtu.be/4xBIa8_s408" target="_blank" rel="noopener">▶ #3 外側足滾球</a>
+      <div class="tip">
+        <div class="tip-h">如何知道自己做對了：</div>
+        <ul>
+          <li>整個腳掌盡可能保持放鬆</li>
+          <li>大約每秒滾動 1 英吋（約 2.5 公分）</li>
+          <li>確保在適當的位置停下，不要滾過頭</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Daily Drill #3 -->
+    <div class="ex">
+      <span class="tag">每日練習 #3 · 每天 2+ 組</span>
+      <h3>側躺 90/90 半滾動（含側向減壓）</h3>
+      <div class="en-name">Sidelying Half-Rolling in 90/90</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <p style="margin:0">讓你能溫和地在髖部創造出移動空間，使後續的練習更有效。</p>
+        </div>
+        <div>
+          <div class="label">次數</div>
+          <p style="margin:0">每側緩慢滾 15 下。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p27_1.jpg" alt="側躺 90/90 半滾動"></figure>
+      <a class="video-btn" href="https://youtu.be/bVNYolybzlY" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+      <div class="tip">
+        <div class="tip-h">如何知道自己做對了：</div>
+        <ul>
+          <li>下背始終放鬆</li>
+          <li>髖部沒有任何夾擠感</li>
+          <li>肩膀不會向前或向後轉動</li>
+          <li>下半身任何部位都沒有緊繃感</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Daily Drill #4 -->
+    <div class="ex">
+      <span class="tag">每日練習 #4 · 每天 3+ 組</span>
+      <h3>脛骨解扭動作</h3>
+      <div class="en-name">Tibial Un-Twister</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <ul style="margin:0">
+            <li>改善脛骨內旋的能力</li>
+            <li>「解開」常見的問題膝蓋呈現方式</li>
+          </ul>
+        </div>
+        <div>
+          <div class="label">次數</div>
+          <p style="margin:0">每側 20–25 下<strong>非常慢</strong>的反覆。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p29_1.jpeg" alt="脛骨解扭動作"></figure>
+      <a class="video-btn" href="https://youtu.be/CnSUPiJmQ1k" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+      <div class="tip">
+        <div class="tip-h">如何知道自己做對了：</div>
+        <ul>
+          <li>膝蓋與足部、髖部保持在一直線上</li>
+          <li>始終維持足部的三個主要接觸點（腳跟＋小趾與大趾的蹠球部）</li>
+          <li>你在膝蓋感覺到奇怪的「牽拉」感，但不會痛</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="color:var(--purple-light);letter-spacing:.05em;">等長訓練 Isometric Exercises · 每週 3 次</h3>
+
+    <!-- Iso #1 -->
+    <div class="ex">
+      <span class="tag">等長 #1</span>
+      <h3>前足腿後肌等長橋式</h3>
+      <div class="en-name">Forefoot Hamstring Isometric Bridge</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <p style="margin:0">改善踝、膝、足周圍共同收縮的入門進階動作。</p>
+          <div class="note"><b>注意：</b>從進階 #1 開始，只有在能輕鬆做到 3 組各 60 秒以上時，才往下一階前進。</div>
+        </div>
+        <div>
+          <div class="label">組數 × 次數</div>
+          <p style="margin:0">3 × 15–60 秒（每天增加 3–5 秒）。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p31_1.jpg" alt="前足腿後肌等長橋式"></figure>
+      <a class="video-btn" href="https://youtu.be/OLYPg6Bgf_Q" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+    </div>
+
+    <!-- Iso #2 -->
+    <div class="ex">
+      <span class="tag">等長 #2</span>
+      <h3>後膝墊高分腿蹲等長</h3>
+      <div class="en-name">Rear Knee Elevated Split Squat Isometric</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <p style="margin:0">改善站姿下踝、膝、足周圍共同收縮的入門進階動作。</p>
+        </div>
+        <div>
+          <div class="label">組數 × 次數</div>
+          <p style="margin:0">3 × 15–45 秒（每天增加 3–5 秒）。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p32_1.jpg" alt="後膝墊高分腿蹲等長"></figure>
+      <a class="video-btn" href="https://youtu.be/l6EgT_GTsUM" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+    </div>
+
+    <h3 style="color:var(--purple-light);letter-spacing:.05em;">肌力訓練 Strength Exercises · 每週 3 次</h3>
+
+    <!-- Str #1 -->
+    <div class="ex">
+      <span class="tag">肌力 #1</span>
+      <h3>腿後肌橋式（脛骨內旋導向）</h3>
+      <div class="en-name">Hamstring Bridge with Tibial Internal Rotation Focus</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <ul style="margin:0">
+            <li>改善小腿（脛骨）在髖伸展時進出內旋的能力</li>
+            <li>強化腿後肌與臀肌</li>
+          </ul>
+        </div>
+        <div>
+          <div class="label">組數 × 次數</div>
+          <p style="margin:0">每側 3 × 8–10 下，節奏 3:1:3。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p33_1.jpeg" alt="腿後肌橋式脛骨內旋"></figure>
+      <a class="video-btn" href="https://youtu.be/l-JMSXLuKyg" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+      <p class="trans-note">動作出處：David Grey</p>
+    </div>
+
+    <!-- Str #2 -->
+    <div class="ex">
+      <span class="tag">肌力 #2</span>
+      <h3>單腳支撐式髖屈伸（含支撐）</h3>
+      <div class="en-name">Kickstand Hinge with Support</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <ul style="margin:0">
+            <li>動態地負荷並強化第一個矯正動作的機制（髖關節後側囊伸展）</li>
+            <li>學會正確地負荷髖部，而不是過度依賴膝蓋</li>
+          </ul>
+          <div class="note"><b>注意：</b>只下降到髖部前側完全沒有感覺（例如髖屈肌夾擠感）的程度。</div>
+        </div>
+        <div>
+          <div class="label">次數</div>
+          <p style="margin:0">3 × 8–12 下慢速反覆。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p34_1.jpg" alt="單腳支撐式髖屈伸"></figure>
+      <a class="video-btn" href="https://youtu.be/ayR4lS9R4PM" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+    </div>
+
+    <h3 style="color:var(--purple-light);letter-spacing:.05em;">增強式訓練 Plyometric Exercises · 每週 3 次</h3>
+
+    <!-- Plyo #1 -->
+    <div class="ex">
+      <span class="tag">增強式 #1</span>
+      <h3>雙腳彈跳（可加入調整）</h3>
+      <div class="en-name">Bilateral Pogo Hops (with optional modifications)</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <ul style="margin:0">
+            <li>建立足、踝、膝肌腱的韌性</li>
+            <li>以低強度訓練動態共同收縮，後續會逐步進階</li>
+          </ul>
+        </div>
+        <div>
+          <div class="label">組數 × 次數</div>
+          <p style="margin:0">每側 3 × 20–30 秒。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p35_1.jpeg" alt="雙腳彈跳"></figure>
+      <a class="video-btn" href="https://youtu.be/u2ymL4HC41g" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+    </div>
+
+    <!-- Plyo #2 -->
+    <div class="ex">
+      <span class="tag">增強式 #2</span>
+      <h3>仰臥靠牆交換</h3>
+      <div class="en-name">Supine Wall Switches</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <ul style="margin:0">
+            <li>建立足、踝、膝肌腱的韌性</li>
+            <li>以低強度訓練動態共同收縮，後續會逐步進階</li>
+          </ul>
+        </div>
+        <div>
+          <div class="label">組數 × 次數</div>
+          <p style="margin:0">每側 3 × 15–20 下。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p36_1.jpeg" alt="仰臥靠牆交換"></figure>
+      <a class="video-btn" href="https://youtu.be/ghy-SC_5H1c" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+    </div>
+
+    <!-- Recap 1-2 -->
+    <div class="recap">
+      <h3>總覽回顧：第 1–2 週</h3>
+      <table>
+        <tr><th>每日練習</th><th>組數 × 次數</th></tr>
+        <tr><td>腿部滾筒放鬆序列</td><td>1 × 各 15 下</td></tr>
+        <tr><td>足部放鬆序列</td><td>1 × 各 15 下</td></tr>
+        <tr><td><a href="https://youtu.be/bVNYolybzlY" target="_blank" rel="noopener">側向減壓滾動（90/90）</a></td><td>每側 1 × 1 分鐘</td></tr>
+        <tr><td><a href="https://youtu.be/CnSUPiJmQ1k" target="_blank" rel="noopener">脛骨解扭</a></td><td>每側 2 × 20–25 下</td></tr>
+      </table>
+      <table>
+        <tr><th>等長訓練</th><th>組數 × 次數</th></tr>
+        <tr><td><a href="https://youtu.be/OLYPg6Bgf_Q" target="_blank" rel="noopener">前足腿後肌等長橋式</a></td><td>每側 3 × 15+ 秒</td></tr>
+        <tr><td><a href="https://youtu.be/l6EgT_GTsUM" target="_blank" rel="noopener">後膝墊高分腿蹲等長</a></td><td>每側 3 × 15+ 秒</td></tr>
+      </table>
+      <table>
+        <tr><th>肌力訓練</th><th>組數 × 次數</th></tr>
+        <tr><td><a href="https://youtu.be/l-JMSXLuKyg" target="_blank" rel="noopener">腿後肌橋式（脛骨內旋）</a></td><td>每側 3 × 8–12 下</td></tr>
+        <tr><td><a href="https://youtu.be/ayR4lS9R4PM" target="_blank" rel="noopener">單腳支撐式髖屈伸</a></td><td>每側 3 × 8–12 下</td></tr>
+      </table>
+      <table>
+        <tr><th>增強式訓練</th><th>組數 × 次數</th></tr>
+        <tr><td><a href="https://youtu.be/u2ymL4HC41g" target="_blank" rel="noopener">雙腳彈跳</a></td><td>每側 3 × 20+ 下</td></tr>
+        <tr><td><a href="https://youtu.be/ghy-SC_5H1c" target="_blank" rel="noopener">仰臥靠牆交換</a></td><td>每側 3 × 15–20 下</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- =================== WEEKS 3-4 =================== -->
+  <div class="week-banner" id="weeks34">
+    <h2>第 3–4 週<span class="en">Weeks 3–4 · Integration &amp; Internal Rotation</span></h2>
+    <p>逐步整合更具挑戰的姿勢，偏向內旋與足部旋前</p>
+  </div>
+
+  <section>
+    <h3 style="color:var(--purple-light);letter-spacing:.05em;">每日練習 Daily Drills</h3>
+
+    <!-- DD#1 3-4 -->
+    <div class="ex">
+      <span class="tag">每日練習 #1 · 每天 3+ 組</span>
+      <h3>足部旋前入門練習</h3>
+      <div class="en-name">Introductory Foot Pronation Drill</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <ul style="margin:0">
+            <li>改善足部與地面連結，並與我們新獲得的髖部活動度與動作能力協同運作</li>
+            <li>改善走路或跑步時轉離身體某一側的能力</li>
+          </ul>
+        </div>
+        <div>
+          <div class="label">次數</div>
+          <p style="margin:0">2 組，每組 15–20 下慢速反覆。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p38_1.jpg" alt="足部旋前入門練習"></figure>
+      <a class="video-btn" href="https://www.youtube.com/watch?v=u8ICj_n4VNc" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+      <div class="tip">
+        <div class="tip-h">如何知道自己做對了：</div>
+        <ul>
+          <li>當膝蓋往前移動時，你感覺足弓（輕到中度地）往地面降低，但不會失去腳跟、大趾蹠球部或小趾蹠球部的接觸</li>
+          <li>整個動作過程中足部保持放鬆</li>
+          <li>前側膝蓋完全沒有緊繃感（若有，你需要讓軀幹更直立，並/或讓施作腳更多重量落在腳跟）</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- DD#2 3-4 -->
+    <div class="ex">
+      <span class="tag">每日練習 #2 · 每天 5+ 組</span>
+      <h3>楔形板旋後練習</h3>
+      <div class="en-name">Wedge Supination Drill</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <ul style="margin:0">
+            <li>改善足部移動到較高足弓姿勢的能力</li>
+            <li>改善髖部轉向該側的能力</li>
+          </ul>
+          <div class="note"><b>注意：</b>不要過度旋轉。如果你只能正確完成 1 或 2 次旋轉，就從那裡開始。</div>
+        </div>
+        <div>
+          <div class="label">次數</div>
+          <p style="margin:0">每側 5 組（1 組 ＝ 2–3 次轉入髖部，再回到中立／髖部朝正前方）。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p40_1.jpg" alt="楔形板旋後練習"></figure>
+      <a class="video-btn" href="https://www.youtube.com/watch?v=kyJ_vh1sa6U" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+      <div class="tip">
+        <div class="tip-h">如何知道自己做對了：</div>
+        <ul>
+          <li>轉動時感覺足弓微微上升</li>
+          <li>下背不會啟動用力</li>
+          <li>施作腿的膝蓋能維持相對朝正前方</li>
+          <li>髖部保持相對水平</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- DD#3 3-4 -->
+    <div class="ex">
+      <span class="tag">每日練習 #3 · 每天 2+ 組</span>
+      <h3>側躺接地（呼吸導向）</h3>
+      <div class="en-name">Sidelying Grounding with Breathing Focus</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <p style="margin:0">訓練當足部往地面推時，肋廓的正確位置與腹部的啟動。</p>
+          <div class="note"><b>注意：</b>若覺得比較舒服，可以讓上方腳放下靠在下方腳上（同時保持大腿之間夾著物品）。</div>
+        </div>
+        <div>
+          <div class="label">次數</div>
+          <p style="margin:0">每側 8 次呼吸。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p42_1.jpg" alt="側躺接地呼吸"></figure>
+      <a class="video-btn" href="https://youtu.be/c-dj-KdT1ao" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+      <div class="tip">
+        <div class="tip-h">如何知道自己做對了：</div>
+        <ul>
+          <li>下背與頸部始終放鬆</li>
+          <li>當你往牆壁推時，唯一感覺到的肌肉是下方側的腹肌，臀肌也許有一點點張力</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="color:var(--purple-light);letter-spacing:.05em;">等長訓練 Isometric Exercises · 每週 3 次</h3>
+
+    <!-- Iso #1 3-4 -->
+    <div class="ex">
+      <span class="tag">等長 #1</span>
+      <h3>前足腿後肌等長橋式：進階 #2 或 #3</h3>
+      <div class="en-name">Forefoot Hamstring Isometric Bridge — Progression #2 or #3</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <p style="margin:0">改善踝、膝、足周圍共同收縮的進階動作。</p>
+          <div class="note"><b>注意：</b>只有在能輕鬆做到 3 組各 60 秒以上時，才往下一階前進。</div>
+        </div>
+        <div>
+          <div class="label">組數 × 次數</div>
+          <p style="margin:0">3 × 30–60 秒（每天增加 3–5 秒）。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p44_1.jpg" alt="前足腿後肌等長橋式進階"></figure>
+      <a class="video-btn" href="https://youtu.be/OLYPg6Bgf_Q" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+    </div>
+
+    <!-- Iso #2 3-4 -->
+    <div class="ex">
+      <span class="tag">等長 #2</span>
+      <h3>分腿蹲等長</h3>
+      <div class="en-name">Split Squat Isometric</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <ul style="margin:0">
+            <li>在直立姿勢下訓練腿後肌、臀肌與小腿的共同收縮</li>
+            <li>是上一階段後膝墊高分腿蹲等長的進階</li>
+          </ul>
+          <div class="note"><b>注意：</b>只下降到完全無痛、且能完整做完 3 組各至少 20 秒的深度，再從那裡逐步進階。</div>
+        </div>
+        <div>
+          <div class="label">組數 × 次數</div>
+          <p style="margin:0">3 × 20–60 秒（每天增加 3–5 秒）。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p45_1.jpg" alt="分腿蹲等長"></figure>
+      <a class="video-btn" href="https://youtu.be/TpAVKQvRWtU" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+    </div>
+
+    <h3 style="color:var(--purple-light);letter-spacing:.05em;">肌力訓練 Strength Exercises · 每週 3 次</h3>
+
+    <!-- Str #1 3-4 -->
+    <div class="ex">
+      <span class="tag">肌力 #1</span>
+      <h3>俯身支撐分腿蹲（旋後導向）</h3>
+      <div class="en-name">Bent-Over Supported Split Squat with Supination Bias</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <ul style="margin:0">
+            <li>進入分腿蹲時，仍以負荷髖部而非膝蓋為主的理想初階進階</li>
+            <li>訓練取得正確轉移重量、負荷髖部所需的足部形態之能力</li>
+          </ul>
+        </div>
+        <div>
+          <div class="label">組數 × 次數</div>
+          <p style="margin:0">每側 3 × 8–12 下。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p46_1.jpg" alt="俯身支撐分腿蹲"></figure>
+      <a class="video-btn" href="https://youtu.be/M-GNocg2kyg" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+      <p class="trans-note">動作出處：Dave O'Sullivan</p>
+    </div>
+
+    <!-- Str #2 3-4 -->
+    <div class="ex">
+      <span class="tag">肌力 #2</span>
+      <h3>單腳支撐式髖屈伸——進階版</h3>
+      <div class="en-name">Kickstand Hinge — Progressed</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <p style="margin:0">與上一階段相同的動作，但現在可以用以下方式進階：</p>
+          <ul style="margin:.3em 0 0">
+            <li>髖部彎曲更深</li>
+            <li>增加重量</li>
+          </ul>
+          <p style="margin:.5em 0 0">建議你選擇上述其中一種方式開始。</p>
+        </div>
+        <div>
+          <div class="label">次數</div>
+          <p style="margin:0">3 × 10 下慢速、可控的反覆。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p47_1.jpg" alt="單腳支撐式髖屈伸進階版"></figure>
+      <a class="video-btn" href="https://youtu.be/ayR4lS9R4PM" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+    </div>
+
+    <!-- Str #3 3-4 -->
+    <div class="ex">
+      <span class="tag">肌力 #3</span>
+      <h3>提踵進階序列</h3>
+      <div class="en-name">Calf Raise Progression</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <ul style="margin:0">
+            <li>強化幫助足弓正確上提的肌肉</li>
+            <li>改善髖部末端範圍的伸展，這對更好的步態與蹬地推進力學非常重要</li>
+          </ul>
+          <div class="note"><b>注意：</b>從進階 #1 開始，當你能做 2 組各 15 下完美反覆且不太疲勞時，即可往下一階前進。</div>
+        </div>
+        <div>
+          <div class="label">次數</div>
+          <p style="margin:0">每側 6–15 下慢速反覆（依你所在的進階為準）。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p48_1.jpg" alt="提踵進階序列"></figure>
+      <a class="video-btn" href="https://youtu.be/8Z0I4RJRaeY" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+    </div>
+
+    <h3 style="color:var(--purple-light);letter-spacing:.05em;">增強式訓練 Plyometric Exercise · 每週 3 次</h3>
+
+    <!-- Plyo #1 3-4 -->
+    <div class="ex">
+      <span class="tag">增強式 #1</span>
+      <h3>單腳上箱彈跳（可加入調整）</h3>
+      <div class="en-name">Single Leg Box Pogo Hops (with optional modifications)</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <ul style="margin:0">
+            <li>建立足、踝、膝肌腱的韌性</li>
+            <li>訓練動態共同收縮，由雙腳跳進階而來</li>
+          </ul>
+        </div>
+        <div>
+          <div class="label">組數 × 次數</div>
+          <p style="margin:0">每側 3 × 20–30+ 秒。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p49_1.jpeg" alt="單腳上箱彈跳"></figure>
+      <a class="video-btn" href="https://youtu.be/HovRiNcjHPg" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+    </div>
+
+    <!-- Recap 3-4 -->
+    <div class="recap">
+      <h3>總覽回顧：第 3–4 週</h3>
+      <table>
+        <tr><th>每日練習</th><th>組數 × 次數</th></tr>
+        <tr><td><a href="https://www.youtube.com/watch?v=u8ICj_n4VNc" target="_blank" rel="noopener">旋前練習</a></td><td>每側 2 × 20 下</td></tr>
+        <tr><td><a href="https://www.youtube.com/watch?v=kyJ_vh1sa6U" target="_blank" rel="noopener">旋後練習</a></td><td>每側 5 × 1–3 轉</td></tr>
+        <tr><td><a href="https://youtu.be/c-dj-KdT1ao" target="_blank" rel="noopener">側躺接地</a></td><td>2 × 8 次呼吸</td></tr>
+      </table>
+      <table>
+        <tr><th>等長訓練</th><th>組數 × 次數</th></tr>
+        <tr><td><a href="https://youtu.be/OLYPg6Bgf_Q" target="_blank" rel="noopener">前足腿後肌等長橋式</a></td><td>每側 3 × 30+ 秒</td></tr>
+        <tr><td><a href="https://youtu.be/TpAVKQvRWtU" target="_blank" rel="noopener">分腿蹲等長</a></td><td>每側 3 × 20+ 秒</td></tr>
+      </table>
+      <table>
+        <tr><th>肌力訓練</th><th>組數 × 次數</th></tr>
+        <tr><td><a href="https://youtu.be/M-GNocg2kyg" target="_blank" rel="noopener">俯身支撐分腿蹲</a></td><td>每側 3 × 8–12 下</td></tr>
+        <tr><td><a href="https://youtu.be/ayR4lS9R4PM" target="_blank" rel="noopener">單腳支撐式髖屈伸 — 進階 #2</a></td><td>每側 3 × 10 下</td></tr>
+        <tr><td><a href="https://youtu.be/8Z0I4RJRaeY" target="_blank" rel="noopener">提踵進階</a></td><td>每側 3 × 6–15 下</td></tr>
+      </table>
+      <table>
+        <tr><th>增強式訓練</th><th>組數 × 次數</th></tr>
+        <tr><td><a href="https://youtu.be/HovRiNcjHPg" target="_blank" rel="noopener">單腳上箱彈跳</a></td><td>每側 3 × 20+ 秒</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- =================== WEEKS 5-6 =================== -->
+  <div class="week-banner" id="weeks56">
+    <h2>第 5–6 週<span class="en">Weeks 5–6 · Dynamic &amp; Late-Stance</span></h2>
+    <p>複製更動態的活動，最大化過渡到站立後期的能力</p>
+  </div>
+
+  <section>
+    <h3 style="color:var(--purple-light);letter-spacing:.05em;">每日練習 Daily Drills</h3>
+
+    <!-- DD#1 5-6 pronation -->
+    <div class="ex">
+      <span class="tag">每日練習 · 每天 2+ 組</span>
+      <h3>旋前練習</h3>
+      <div class="en-name">Pronation Drill</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <p style="margin:0">完整整合踝關節背屈與足部旋前。</p>
+          <p style="margin:.5em 0 0">先從第一個進階開始，當你能有信心地完成 2 組各 15 下完美反覆後，再進到第二個進階。</p>
+        </div>
+        <div>
+          <div class="label">次數</div>
+          <p style="margin:0">每側 20 下慢速反覆。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p51_1.jpg" alt="旋前練習"></figure>
+      <a class="video-btn" href="https://www.youtube.com/watch?v=g3zPFQ0-1Tk" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+    </div>
+
+    <!-- DD 5-6 glute max -->
+    <div class="ex">
+      <span class="tag">每日練習 · 每天 2+ 組</span>
+      <h3>側躺臀大肌</h3>
+      <div class="en-name">Sidelying Glute Max</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <ul style="margin:0">
+            <li>建立足弓與臀肌啟動之間的協調</li>
+            <li>改善把骨盆轉向下方側的能力</li>
+          </ul>
+        </div>
+        <div>
+          <div class="label">次數</div>
+          <p style="margin:0">兩側各 8 次呼吸。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p52_1.jpg" alt="側躺臀大肌"></figure>
+      <a class="video-btn" href="https://youtu.be/w4DkkdHwc5U" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+      <div class="tip">
+        <div class="tip-h">如何知道自己做對了：</div>
+        <ul>
+          <li>你只感覺到上方側的臀肌與下方側的腹肌在用力（也許下方側內側大腿有一點點）</li>
+          <li>你感覺到上方側的足弓穩穩地抵住牆壁</li>
+          <li>頸部與下背放鬆</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="color:var(--purple-light);letter-spacing:.05em;">等長訓練 Isometric Exercises · 每週 3 次</h3>
+
+    <!-- Iso #1 5-6 -->
+    <div class="ex">
+      <span class="tag">等長 #1</span>
+      <h3>Hauser 旋前等長</h3>
+      <div class="en-name">Hauser Pronation Isometric</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <p style="margin:0">強化足部旋前的肌肉群。</p>
+          <div class="note"><b>注意：</b>很多人會從這個動作獲益良多，並立即注意到明顯效果——走路時足部會感覺更「貼地」。如果你覺得這個動作很有幫助，每天做也沒問題，很可能值得。</div>
+        </div>
+        <div>
+          <div class="label">組數 × 次數</div>
+          <p style="margin:0">每側 3 × 15–45 秒（每天嘗試增加時間，目標 45 秒）。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p54_1.jpeg" alt="Hauser 旋前等長"></figure>
+      <a class="video-btn" href="https://youtu.be/f51_RPFd1ik" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+      <a class="video-btn alt" href="https://youtu.be/c-MYWX_g2yU" target="_blank" rel="noopener">替代動作（多數人較容易上手）</a>
+    </div>
+
+    <!-- Iso #2 5-6 -->
+    <div class="ex">
+      <span class="tag">等長 #2</span>
+      <h3>彈簧踝等長</h3>
+      <div class="en-name">Spring-Ankle Isometric</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <ul style="margin:0">
+            <li>強化足底肌肉</li>
+            <li>改善足、膝、髖周圍的共同收縮</li>
+            <li>儘管這是等長動作，最好每天做</li>
+          </ul>
+        </div>
+        <div>
+          <div class="label">組數 × 次數</div>
+          <p style="margin:0">每側 3 × 30–60 秒（每天嘗試增加時間）。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p55_1.jpeg" alt="彈簧踝等長"></figure>
+      <a class="video-btn" href="https://youtu.be/KBYrfn33PAI" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+      <a class="video-btn alt" href="https://youtu.be/tSJgB7nmjcQ" target="_blank" rel="noopener">替代動作（若第一個感覺不對就用這個）</a>
+    </div>
+
+    <h3 style="color:var(--purple-light);letter-spacing:.05em;">肌力訓練 Strength Exercises · 每週 3 次</h3>
+
+    <!-- Str #1 5-6 -->
+    <div class="ex">
+      <span class="tag">肌力 #1</span>
+      <h3>單腳支撐式髖屈伸（前足導向）</h3>
+      <div class="en-name">Kickstand Hinge with Forefoot Focus</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <p style="margin:0">在比先前髖屈伸更具挑戰的變化中，強化小腿、腿後肌、股四頭肌與臀肌的共同收縮。</p>
+        </div>
+        <div>
+          <div class="label">組數 × 次數</div>
+          <p style="margin:0">每側 3 × 8–12 下。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p56_1.jpeg" alt="單腳支撐式髖屈伸前足導向"></figure>
+      <a class="video-btn" href="https://youtu.be/W_kl87cqS0o" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+    </div>
+
+    <!-- Str #2 5-6 -->
+    <div class="ex">
+      <span class="tag">肌力 #2</span>
+      <h3>俯身分腿蹲（旋前導向）</h3>
+      <div class="en-name">Bent-Over Split Squat with Pronation Focus</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <p style="margin:0">著重於改善足部旋前力學，同時讓足與膝有大量正確的負荷。</p>
+        </div>
+        <div>
+          <div class="label">組數 × 次數</div>
+          <p style="margin:0">每側 3 × 8–12 下。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p57_1.jpg" alt="俯身分腿蹲旋前導向"></figure>
+      <a class="video-btn" href="https://youtu.be/HDxrwRkKlk4" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+    </div>
+
+    <!-- Str #3 5-6 -->
+    <div class="ex">
+      <span class="tag">肌力 #3</span>
+      <h3>提踵進階序列</h3>
+      <div class="en-name">Calf Raise Progression</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <ul style="margin:0">
+            <li>強化幫助足弓正確上提的肌肉</li>
+            <li>改善髖部末端範圍的伸展，這對更好的步態與蹬地推進力學非常重要</li>
+          </ul>
+          <div class="note"><b>注意：</b>從你上一階段（第 4 週）結束的進階繼續往下做。</div>
+        </div>
+        <div>
+          <div class="label">次數</div>
+          <p style="margin:0">每側 6–15 下慢速反覆（依你所在的進階為準）。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p58_1.jpg" alt="提踵進階序列"></figure>
+      <a class="video-btn" href="https://youtu.be/8Z0I4RJRaeY" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+    </div>
+
+    <h3 style="color:var(--purple-light);letter-spacing:.05em;">增強式訓練 Plyometric Exercises · 每週 3 次</h3>
+
+    <!-- Plyo #1 5-6 -->
+    <div class="ex">
+      <span class="tag">增強式 #1</span>
+      <h3>單腳多方向彈跳（可加入退階）</h3>
+      <div class="en-name">Single Leg Multi-Directional Pogo Hops with Optional Regressions</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <p style="margin:0">透過墊高增加挑戰，改善疲勞下的肌腱強度與韌性。</p>
+        </div>
+        <div>
+          <div class="label">組數 × 次數</div>
+          <p style="margin:0">每側 3 × 30–60 秒。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p59_1.jpeg" alt="單腳多方向彈跳"></figure>
+      <a class="video-btn" href="https://youtu.be/S9zS3Kj2WRQ" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+      <p class="trans-note">動作出處：Paul Fabritz</p>
+    </div>
+
+    <!-- Plyo #2 5-6 -->
+    <div class="ex">
+      <span class="tag">增強式 #2</span>
+      <h3>單腳側向跨欄跳——雙次觸地</h3>
+      <div class="en-name">Single Leg Lateral Hurdle Hops — Double-Contact</div>
+      <div class="ex-grid two">
+        <div>
+          <div class="label">動作與目的</div>
+          <p style="margin:0">訓練更高的力量輸出與能力，以強化膝、踝、足的肌腱。</p>
+          <p style="margin:.5em 0 0">只要高度約 2–6 英吋（約 5–15 公分），也可以用跨欄以外的其他物品。</p>
+        </div>
+        <div>
+          <div class="label">組數 × 次數</div>
+          <p style="margin:0">每側 2 × 5–6 下。</p>
+        </div>
+      </div>
+      <figure><img loading="lazy" decoding="async" src="images/p60_1.jpeg" alt="單腳側向跨欄跳"></figure>
+      <a class="video-btn" href="https://youtu.be/xXjVr4r7OpY" target="_blank" rel="noopener">▶ 觀看示範影片</a>
+    </div>
+
+    <!-- Recap 5-6 -->
+    <div class="recap">
+      <h3>總覽回顧：第 5–6 週</h3>
+      <table>
+        <tr><th>每日練習</th><th>組數 × 次數</th></tr>
+        <tr><td><a href="https://youtu.be/w4DkkdHwc5U" target="_blank" rel="noopener">側躺臀大肌</a></td><td>每側 2 × 8 次呼吸</td></tr>
+        <tr><td><a href="https://youtu.be/ulKCA37iLIY" target="_blank" rel="noopener">PRI 站立中期交替跨步</a></td><td>每側 2 × 30+ 秒</td></tr>
+      </table>
+      <table>
+        <tr><th>等長訓練</th><th>組數 × 次數</th></tr>
+        <tr><td><a href="https://youtu.be/f51_RPFd1ik" target="_blank" rel="noopener">Hauser 旋前等長</a></td><td>每側 3 × 15–45 秒</td></tr>
+        <tr><td><a href="https://youtu.be/KBYrfn33PAI" target="_blank" rel="noopener">彈簧踝等長</a></td><td>每側 3 × 30+ 秒</td></tr>
+      </table>
+      <table>
+        <tr><th>肌力訓練</th><th>組數 × 次數</th></tr>
+        <tr><td><a href="https://www.youtube.com/watch?v=W_kl87cqS0o" target="_blank" rel="noopener">單腳支撐式髖屈伸（前足導向）</a></td><td>每側 3 × 12 下</td></tr>
+        <tr><td><a href="https://youtu.be/HDxrwRkKlk4" target="_blank" rel="noopener">俯身分腿蹲（旋前導向）</a></td><td>每側 3 × 8–12 下</td></tr>
+        <tr><td><a href="https://youtu.be/8Z0I4RJRaeY" target="_blank" rel="noopener">提踵進階</a></td><td>每側 3 × 8–12 下</td></tr>
+      </table>
+      <table>
+        <tr><th>增強式訓練</th><th>組數 × 次數</th></tr>
+        <tr><td><a href="https://youtu.be/S9zS3Kj2WRQ" target="_blank" rel="noopener">多方向彈跳</a></td><td>每側 3 × 30+ 秒</td></tr>
+        <tr><td><a href="https://www.youtube.com/watch?v=xXjVr4r7OpY" target="_blank" rel="noopener">單腳側向跨欄跳 — 雙次觸地</a></td><td>每側 2 × 5–6 下</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- OFFER -->
+  <section id="offer">
+    <h2>想要更好的成果？<span class="en">Own Your Body Course</span></h2>
+    <div class="section-rule"></div>
+    <div class="callout">
+      <figure style="text-align:center;margin-top:0"><img loading="lazy" decoding="async" src="images/p62_1.jpg" alt="Own Your Body Course" style="max-width:240px;margin:0 auto;"></figure>
+      <p><strong>獨家 5 折優惠，購買全新的「Own Your Body」課程。</strong></p>
+      <p>如果你喜歡這套計畫，並想深入了解背後的科學、原理與原則，那麼「Own Your Body」課程很適合你。</p>
+      <p>這套於 2025 年推出的新課程，是我第一次為像你這樣的一般大眾，設計用來理解他們不良姿勢、活動度受限與疼痛之真正根本原因的課程。內容有四個彼此堆疊的模組：</p>
+      <ul>
+        <li>簡單易懂的姿勢與動作生物力學</li>
+        <li>容易使用且好理解的自我評估</li>
+        <li>依你評估結果、針對個人需求量身打造的漸進式動作系列</li>
+      </ul>
+      <p><a class="video-btn" href="https://www.conorharris.com/offers/TZ6eqoX3?coupon_code=OYB50" target="_blank" rel="noopener">前往優惠連結（折扣碼：OYB50）</a></p>
+    </div>
+  </section>
+
+  <!-- ENDING -->
+  <section id="ending">
+    <h2>結語<span class="en">Ending Notes</span></h2>
+    <div class="section-rule"></div>
+    <p>希望你喜歡這套計畫！我有信心，只要你願意花時間並信任這個過程，就會看到一些很棒的改變。</p>
+    <p>請記得，這套計畫的設計是讓你自我引導完成的，並不是由我親自一對一訓練你。</p>
+    <p>我們發現，這套計畫最好的成果，來自那些找到最適合自己身體的方式、並耐心地以正確意圖反覆練習、精熟動作的人。這只能透過反覆與正確的專注來達成。</p>
+    <p>如果你想要更個人化的方式，可以透過<a href="https://www.conorharris.com/online-training" target="_blank" rel="noopener">這個網頁</a>聯繫我信任的教練。</p>
+  </section>
+
+</main>
+
+<footer>
+  <p>© Conor Harris 2023 – 至今 · 原著《Lower Limb Foundations》</p>
+  <p>本頁為繁體中文翻譯版，僅供教育用途。原始內容與影片著作權皆屬 Conor Harris 所有。</p>
+</footer>
+
+</body>
+</html>
